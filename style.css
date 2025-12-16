@@ -1,0 +1,203 @@
+*{ 
+    margin: 0px; 
+    padding: 0px; 
+    box-sizing: border-box; 
+    position: relative;
+}  
+body{ 
+    height: 2000px;
+}
+.haha{ 
+    background-image: url(bg-header-desktop.png); 
+
+} 
+.haha{ 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+} 
+.hehe{ 
+    margin-top: 90px; 
+    margin-bottom: 20px;
+} 
+ 
+.satauri{ 
+font-size: 40px;
+
+}  
+.psatauri{ 
+    width: 500px; 
+    top: 20px; 
+    text-align: center;  
+    color: gray;
+}
+.baba{ 
+    display: flex ; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+} 
+.buttons{ 
+    display: flex;  
+    top: 60px;
+    gap: 20px;
+} 
+.ios{ 
+    background-color: hsl(171, 66%, 44%); 
+    border: none; 
+    border-radius: 20px; 
+    color: white; 
+    transition: 0.3s;  
+    width: 150px; 
+    height: 40px;
+} 
+.ios:hover{ 
+    color:hsl(171, 66%, 44%) ; 
+    background-color: white;
+} 
+ 
+.mac{ 
+    background-color:hsl(233, 100%, 69%); 
+    border: none; 
+    border-radius: 20px; 
+    color: white; 
+    transition: 0.3s;  
+    width: 150px; 
+    height: 40px;
+} 
+.mac:hover{ 
+    color:hsl(233, 100%, 69%) ; 
+    background-color: white;
+}  
+ 
+p{ 
+    color: gray; 
+    line-height: 22px;
+} 
+
+@media (max-width:650px){ 
+    .satauri{ 
+        width: 450px; 
+        text-align: center;
+    } 
+    .psatauri{ 
+        width: 370px;
+    }
+} 
+@media(max-width:450px){ 
+    .satauri{ 
+        width: 370px;
+    }
+} 
+@media(max-width:380px){ 
+    .satauri{ 
+        width: 340px;
+    } 
+    .psatauri{ 
+        width: 300px;
+    } 
+    .buttons{ 
+        flex-direction: column;
+    }
+} 
+ 
+.snippets{ 
+    top: 200px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+} 
+.pkeep{ 
+    width: 550px; 
+    text-align: center; 
+    margin-top: 30px;
+} 
+@media(max-width:700px){ 
+    .pkeep{ 
+width: 450px;
+    }
+} 
+@media(max-width:570px){ 
+    .pkeep{ 
+        width: 290px;
+    } 
+    .Keep{ 
+        width: 290px; 
+        text-align: center;
+    }
+} 
+.photo1{ 
+    display: flex; 
+    top: 300px;
+} 
+.easily{ 
+    width: 300px; 
+    margin-bottom: 40px; 
+    line-height: 25px;
+} 
+.phototext1{ 
+    margin-left: 100px; 
+    margin-top: 50px; 
+} 
+@media(max-width:1160px){ 
+    .computer{ 
+        width: 500px;
+    }
+} 
+@media(max-width:900px){  
+.photo1{ 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+}
+} 
+@media(max-width:500px){ 
+    .computer{ 
+        width: 330px;
+    } 
+    .phototext1{ 
+        margin-left: 0px;
+    } 
+    .easily{ 
+        text-align: center; 
+
+    } 
+    h2{ 
+text-align: center;
+    }
+} 
+ 
+.textphoto2{ 
+    top: 500px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+} 
+.h1{ 
+    text-align: center; 
+    margin-bottom: 30px;
+} 
+.p1{ 
+    width: 540px; 
+    text-align: center; 
+    margin-bottom: 80px;
+} 
+@media(max-width:910px){ 
+    .img1{ 
+        width: 500px;
+    }
+} 
+@media(max-width:550px){ 
+    .p1{ 
+        width: 330px;
+    } 
+    .h1{ 
+        width: 330px;
+    } 
+    .img1{ 
+        width: 330px;
+    }
+}
